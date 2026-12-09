@@ -60,7 +60,7 @@ Par exemple, au 31 décembre 2025, NVIDIA obtient 4/5 et un signal Achat. Sa cl�
 - `notebooks/` : les notebooks Jupyter d'exploration et d'analyse
 - `scripts/` : les scripts Python du projet
 - `sql/` : les requêtes SQL
-- `api/` : dossier réservé dans la structure du projet
+- `api/` : API REST FastAPI et interface web de Select Equity
 - `dashboard/` : le rapport Power BI et ses captures d'écran
 - `docs/` : la fiche projet et les documents du projet
 
