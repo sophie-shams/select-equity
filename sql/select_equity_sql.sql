@@ -1,6 +1,4 @@
--- Select Equity | Tables, vues et contrôles dans MySQL Workbench
--- Lance le fichier entier pour actualiser les vues et vérifier les données déjà disponibles.
--- Les commandes d'import sont commentées à l'étape 2.
+-- Création de la base et des tables
 
 -- 1. Je crée la base de test et ses quatre tables.
 
@@ -47,11 +45,7 @@ CREATE TABLE IF NOT EXISTS synthese_financiere (
 );
 
 -- 2. Imports ponctuels des CSV
--- Pour une table vide à alimenter, copie seulement son LOAD DATA dans un onglet SQL,
--- précédé de USE select_equity_sql;. Laisse ce bloc commenté dans le fichier principal.
--- Le CSV des cours utilisé dans Workbench est séparé par des points-virgules
--- et ses dates sont au format JJ/MM/AAAA.
--- LOAD DATA LOCAL INFILE nécessite un client et un serveur qui autorisent l'import local.
+
 /*
 LOAD DATA LOCAL INFILE '/Users/hellososo/Documents/SOPHIE/Data analyst /select-equity/data/processed/referentiel_titres.csv'
 INTO TABLE referentiel_titres
@@ -173,7 +167,7 @@ FROM v_fiche_action_2025
 ORDER BY Ticker;
 
 -- 5. Je ramène les cours ajustés à 100 au 31 décembre 2020.
--- Un ticker sans cours ajusté à cette date sera absent du résultat.
+
 
 SELECT
     c.`Date`,
